@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f7f7"/>
+      <stop offset="1" stop-color="#ececec"/>
+    </linearGradient>
+    <filter id="grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.55
+        0 0 0 0 0.55
+        0 0 0 0 0.55
+        0 0 0 -0.85 0.35" />
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="1000" filter="url(#grain)" opacity="0.28"/>
+
+  <g fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M220 720 C380 610 520 640 660 560 C800 480 900 430 1040 460 C1180 490 1300 560 1380 640" opacity="0.35"/>
+    <path d="M190 700 C360 590 520 600 670 520 C830 440 950 390 1090 420 C1230 450 1370 550 1450 630" opacity="0.42"/>
+    <path d="M160 680 C350 560 520 560 700 480 C900 390 1030 350 1170 380 C1320 420 1450 520 1520 610" opacity="0.55"/>
+
+    <path d="M260 780 C430 660 560 700 720 610 C880 520 990 490 1120 520 C1250 550 1360 620 1450 700" opacity="0.28"/>
+    <path d="M310 820 C470 710 600 750 760 660 C920 570 1040 550 1160 580 C1290 610 1380 670 1480 750" opacity="0.22"/>
+
+    <path d="M520 300 C620 240 740 230 840 260 C950 292 1020 360 1010 440 C1000 520 900 610 760 660 C620 710 500 700 430 640 C350 574 360 420 520 300" opacity="0.65"/>
+    <path d="M580 330 C650 290 730 285 800 304 C880 326 930 372 922 430 C912 494 842 554 750 588 C658 624 572 616 522 578 C468 536 468 420 580 330" opacity="0.5"/>
+    <path d="M650 360 C700 334 752 332 800 346 C856 362 892 394 886 432 C878 476 830 516 764 540 C696 566 634 560 600 532 C562 500 570 416 650 360" opacity="0.35"/>
+
+    <path d="M1120 250 C1200 220 1290 230 1360 270 C1435 312 1460 380 1410 440 C1360 500 1260 520 1165 490 C1080 463 1048 392 1068 330 C1085 280 1112 260 1120 250" opacity="0.55"/>
+    <path d="M1160 280 C1215 262 1274 268 1320 294 C1370 324 1388 368 1354 408 C1320 450 1252 464 1188 444 C1130 426 1108 376 1122 336 C1132 306 1154 286 1160 280" opacity="0.35"/>
+  </g>
+</svg>
