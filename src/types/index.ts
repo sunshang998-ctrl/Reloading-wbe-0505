@@ -5,6 +5,7 @@ export interface Project {
   image: string;
   description?: string;
   author?: string;
+  link?: string;
 }
 
 export interface HeroSlide {

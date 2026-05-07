@@ -7,7 +7,8 @@ export const PROJECTS: Project[] = [
     category: 'ARCHITECTURE', 
     image: '/generated/architecture.svg',
     description: '砖红灰砖不同区域之间的物理和视觉界，建筑与周围景观的和谐关系，开敞走廊作为建筑体验中不可或缺的一部分。',
-    author: 'PRACTICA ARQUITECTURA'
+    author: 'PRACTICA ARQUITECTURA',
+    link: 'https://example.com/project/el-encino'
   },
   { 
     id: 4, 
@@ -67,17 +68,17 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     image: '/slide-2.png',
-    title: 'MINIMALIST INTERIOR',
-    subtitle: '极简主义室内空间'
+    title: 'BESPOKE INTERIOR',
+    subtitle: '定制主义室内空间'
   },
   {
     image: '/slide-3.png',
-    title: 'URBAN ARCHITECTURE',
-    subtitle: '现代城市建筑'
+    title: 'PRIVATE RESIDENTIAL SPACES',
+    subtitle: '私人住宅建筑空间'
   },
   {
     image: '/slide-4.png',
-    title: 'COMMERCIAL SPACES',
-    subtitle: '高端商业综合体'
+    title: 'TRENDY RETAIL SPACES',
+    subtitle: '潮流店铺空间'
   }
 ];

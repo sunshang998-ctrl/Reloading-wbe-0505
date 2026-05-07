@@ -112,15 +112,17 @@ export const Portfolio = () => {
                     {project.title}
                   </motion.h3>
                   {/* Button that opens external link */}
-                <a 
-                  href="https://example.com/project-details" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-white hover:opacity-70 transition-opacity"
-                >
-                  <span className="w-8 h-[1px] bg-white"></span>
-                  VIEW PROJECT
-                </a>
+                  {project.link && (
+                    <a 
+                      href={project.link} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-white hover:opacity-70 transition-opacity"
+                    >
+                      <span className="w-8 h-[1px] bg-white"></span>
+                      VIEW PROJECT
+                    </a>
+                  )}
                 </motion.div>
               </motion.div>
             ))}

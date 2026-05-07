@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { Search, Menu } from 'lucide-react';
 import { PROJECTS } from '../data';
 
 export default function Gallery() {
@@ -38,29 +37,41 @@ export default function Gallery() {
       {/* Main Grid Content */}
       <main className="px-6 pb-24">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mt-8">
-          {PROJECTS.map((project) => (
-            <article key={project.id} className="group cursor-pointer flex flex-col h-full">
-              <div className="w-full aspect-[3/4] overflow-hidden mb-6">
-                <img 
-                  src={project.image} 
-                  alt={project.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-              </div>
-              <h2 className="text-[15px] font-medium text-brand-dark mb-3 leading-snug">
-                {project.title}
-              </h2>
-              <p className="text-[12px] text-gray-500 leading-relaxed mb-6 line-clamp-3">
-                {project.description}
-              </p>
-              <div className="mt-auto">
-                <p className="text-[10px] text-gray-400 uppercase tracking-wider">
-                  {project.author} <span className="mx-1">|</span> {project.category}
+          {PROJECTS.map((project) => {
+            const content = (
+              <>
+                <div className="w-full aspect-[3/4] overflow-hidden mb-6">
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                </div>
+                <h2 className="text-[15px] font-medium text-brand-dark mb-3 leading-snug">
+                  {project.title}
+                </h2>
+                <p className="text-[12px] text-gray-500 leading-relaxed mb-6 line-clamp-3">
+                  {project.description}
                 </p>
-              </div>
-            </article>
-          ))}
+                <div className="mt-auto">
+                  <p className="text-[10px] text-gray-400 uppercase tracking-wider">
+                    {project.author} <span className="mx-1">|</span> {project.category}
+                  </p>
+                </div>
+              </>
+            );
+
+            return project.link ? (
+              <a key={project.id} href={project.link} target="_blank" rel="noopener noreferrer" className="group cursor-pointer flex flex-col h-full">
+                {content}
+              </a>
+            ) : (
+              <article key={project.id} className="group cursor-pointer flex flex-col h-full">
+                {content}
+              </article>
+            );
+          })}
         </div>
       </main>
     </div>
